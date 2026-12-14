@@ -400,8 +400,7 @@ faq_items = [
     ("Combien de tables pour mes invités ?", "Jusqu'à 15 invités, une table suffit. De 15 à 35 invités, je conseille deux tables. De 35 à 60, trois tables. Au-delà de 60 invités, on en parle et je vous fais une proposition sur mesure."),
     ("Vous vous déplacez où ?", "Partout sur la Côte d'Azur : Cannes, Antibes, Nice, Grasse, Mandelieu, Monaco et alentours. Pour un événement plus loin, appelez-moi, on trouvera une solution."),
     ("Les prix incluent-ils le déplacement ?", "Les prix sont indiqués à partir de. Le déplacement dépend du lieu de votre événement, il est précisé dans votre devis, sans surprise."),
-    ("Peut-on faire gagner des lots ?", "Oui, c'est même une bonne idée pour la fin de soirée. Les lots sont choisis et fournis par l'organisateur. YesMoreBet ne fournit pas de lots."),
-    ("Comment réserver ma date ?", "Un acompte de 30 % confirme votre date. Le solde est réglé en fin de prestation."),
+    ("Comment réserver ma date ?", "Un acompte de 30 % confirme votre date. Il vous protège, vous et votre date, et il me protège aussi en cas d'annulation de dernière minute. Le solde est réglé en fin de prestation."),
     ("Et si je dois annuler ?", "Plus de 15 jours avant : l'acompte est remboursé en totalité. Entre 15 et 7 jours avant : 50 % de l'acompte est remboursé. Moins de 7 jours avant : l'acompte est conservé. Si c'est moi qui annule, je vous rembourse 100 % sous 5 jours ouvrés."),
 ]
 faq = '''
