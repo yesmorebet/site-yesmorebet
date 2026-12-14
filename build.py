@@ -215,7 +215,7 @@ accueil = f'''
 <div class="kicker">Qui suis-je</div>
 <h2 class="titre">Guillaume, croupier de métier</h2>
 <p class="lead">Après 8 ans en casino professionnel, j'ai créé YesMoreBet pour apporter cette expérience dans les événements privés de la Côte d'Azur.</p>
-<p style="margin-top:16px">Je ne suis pas un animateur déguisé en croupier. Je connais les jeux, les gestes et le rythme d'une vraie table. C'est moi que vous avez au téléphone, et c'est moi qui suis derrière la table le soir de votre événement.</p>
+<p style="margin-top:16px">Je connais les jeux, les gestes et le rythme d'une vraie table. C'est moi que vous avez au téléphone, et c'est moi qui suis derrière la table le soir de votre événement.</p>
 </div>
 </div>
 </section>
@@ -393,7 +393,7 @@ faq_items = [
     ("C'est légal ?", "Oui. Les jetons sont 100 % fictifs et n'ont aucune valeur. Il n'y a jamais d'argent réel en jeu. C'est une animation de loisir, au même titre qu'un karaoké ou un photobooth."),
     ("Avec quoi jouent les invités ?", "Chaque invité reçoit des jetons fictifs YesMoreBet en début de soirée. Tout le monde part à égalité, et la soirée se termine par un classement des meilleurs joueurs."),
     ("Faut-il savoir jouer ?", "Pas du tout. J'explique les règles à chaque nouveau joueur, simplement et avec le sourire. En quelques minutes, tout le monde suit."),
-    ("Combien de temps dure l'animation ?", "Le forfait couvre votre soirée, jusqu'à 4 heures environ. On ne compte pas les minutes : tout dépend de l'ambiance. Si vous voulez aller plus loin, on peut prolonger jusqu'à 5 heures, à prévoir dans le devis."),
+    ("Combien de temps dure l'animation ?", "Ça dépend de plusieurs choses : l'ambiance, le nombre d'invités, le déroulé de votre soirée. Une animation peut durer 1 h 30, 2 heures, souvent plus. Le forfait va jusqu'à 4 heures. Si vous souhaitez que ça dure plus longtemps, on en parle ensemble et je l'intègre à votre devis."),
     ("Combien de temps pour l'installation ?", "Comptez environ 30 minutes avant l'arrivée des invités pour installer, et autant après pour tout ranger. Prévoyez-le dans votre planning."),
     ("De combien de place avez-vous besoin ?", "Environ 2,5 m sur 2,5 m pour une table de blackjack, et 3 m de diamètre pour la roulette. Le sol doit être plat."),
     ("Les chaises sont-elles fournies ?", "Non, elles sont à prévoir par l'organisateur. Comptez 6 chaises pour le blackjack. À la roulette, on joue debout."),
