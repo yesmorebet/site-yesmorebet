@@ -275,7 +275,7 @@ tarifs = f'''
 <li>Installation et démontage</li>
 </ul>
 </div>
-<div class="prix"><small>À partir de</small><strong>790 €</strong><a class="btn btn-ligne" href="contact.html">Me contacter</a></div>
+<div class="prix"><span class="apartir">À partir de</span><strong>790 €</strong><a class="btn btn-ligne" href="contact.html">Me contacter</a></div>
 </div>
 </article>
 
@@ -293,7 +293,7 @@ tarifs = f'''
 <li>Installation et démontage</li>
 </ul>
 </div>
-<div class="prix"><small>À partir de</small><strong>1 490 €</strong><a class="btn btn-or" href="contact.html">Me contacter</a></div>
+<div class="prix"><span class="apartir">À partir de</span><strong>1 490 €</strong><a class="btn btn-or" href="contact.html">Me contacter</a></div>
 </div>
 </article>
 
@@ -315,7 +315,7 @@ tarifs = f'''
 <h2>Vous avez déjà le matériel ?</h2>
 <p>Vous avez vos tables, vos cartes et vos jetons ? Je viens avec mon expérience de croupier de casino pour animer votre soirée. Je peux compléter avec mes jetons si besoin.</p>
 </div>
-<div class="prix"><small>Croupier seul, à partir de</small><strong>450 €</strong><small>+ 400 € par croupier supplémentaire</small></div>
+<div class="prix"><span class="apartir">Croupier seul, à partir de</span><strong>450 €</strong><small>+ 400 € par croupier supplémentaire</small></div>
 </div>
 
 <div class="conditions">
