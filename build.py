@@ -10,7 +10,7 @@ from pathlib import Path
 ROOT = Path(__file__).parent
 
 # Mettre False le jour où le site passe sur yesmorebet.fr
-APERCU = True
+APERCU = False
 
 TEL = "+33603328517"
 TEL_AFF = "06 03 32 85 17"
