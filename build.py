@@ -47,7 +47,7 @@ def btn_mail(cls="btn btn-ligne"):
 
 def contact_bloc(titre="Parlons de votre soirée"):
     return f'''<section><div class="wrap"><div class="contact-bloc">
-<div class="suits" aria-hidden="true">♠ ♦ ♣ ♥</div>
+<div class="suits" aria-hidden="true">♦ ♠ ♥ ♣</div>
 <h2>{titre}</h2>
 <p>Pour recevoir votre devis gratuit, indiquez-moi la date, le lieu, le nombre d'invités et le type de soirée. Je vous réponds sous 24 à 48 h.</p>
 <div class="btns">{btn_appeler()}{btn_whatsapp()}{btn_mail()}</div>
@@ -155,7 +155,7 @@ accueil = f'''
 <section class="hero">
 <img src="assets/img/blackjack-croupier-cartes.webp" alt="Croupier YesMoreBet à une table de blackjack avec cartes et jetons personnalisés" fetchpriority="high">
 <div class="wrap">
-<div class="suits" aria-hidden="true">♠ ♦ ♣ ♥</div>
+<div class="suits" aria-hidden="true">♦ ♠ ♥ ♣</div>
 <h1>L'animation casino fictif pour vos soirées sur la Côte d'Azur</h1>
 <p class="lead">De vraies tables de casino, des jetons à nos couleurs et un croupier de métier. Soirées privées, mariages, anniversaires et événements d'entreprise.</p>
 <div class="btns">{btn_appeler()}{btn_whatsapp()}<a class="btn btn-ligne" href="tarifs.html">Voir les tarifs</a></div>
@@ -176,7 +176,7 @@ accueil = f'''
 <div class="texte">
 <div class="kicker">Le concept</div>
 <h2 class="titre">Un vrai casino, sans argent réel</h2>
-<p class="lead">Chaque invité reçoit des jetons fictifs en début de soirée et part à égalité. Blackjack, roulette : je vous explique les règles, j'anime la table et je fais monter l'ambiance.</p>
+<p class="lead">Chaque invité reçoit un jeton fictif de 100 en début de soirée, qu'il change à la table. Tout le monde part à égalité. Blackjack, roulette : je vous explique les règles, j'anime la table et je fais monter l'ambiance.</p>
 <p style="margin-top:16px">Même ceux qui n'ont jamais mis les pieds dans un casino se prennent au jeu en quelques minutes. Personne ne perd d'argent, tout le monde passe un bon moment, et la soirée se termine par un classement des meilleurs joueurs.</p>
 <div class="btns" style="margin-top:28px"><a class="btn btn-or" href="tarifs.html">Voir les formules</a></div>
 </div>
@@ -252,7 +252,7 @@ tarifs = f'''
 <section>
 <div class="wrap stack">
 <div class="centre">
-<div class="suits" aria-hidden="true">♠ ♦ ♣ ♥</div>
+<div class="suits" aria-hidden="true">♦ ♠ ♥ ♣</div>
 <h1 class="titre">Nos tarifs</h1>
 <p class="lead">Une animation casino 100 % fictif, avec de vraies tables professionnelles et un croupier de métier. Après 8 ans en casino professionnel, j'ai créé YesMoreBet pour apporter cette expérience dans vos soirées sur la Côte d'Azur.</p>
 </div>
@@ -284,7 +284,7 @@ tarifs = f'''
 <div class="corps">
 <div class="infos">
 <span class="badge">La plus demandée</span>
-<div class="kicker" style="margin:0">Conseillé de 15 à 35 invités</div>
+<div class="kicker" style="margin:0">Conseillé de 15 à 40 invités</div>
 <h2>2 tables, 2 croupiers</h2>
 <p>Blackjack et Roulette</p>
 <ul>
@@ -305,7 +305,8 @@ tarifs = f'''
 </div>
 
 <div class="notes">
-<p><b>Plus de 60 invités :</b> sur devis, contactez-moi.</p>
+<p><b>Plus de 40 invités :</b> sur devis, contactez-moi.</p>
+<p><b>Déplacement :</b> sans frais de Nice jusqu'à Mandelieu-la-Napoule. Au-delà, des frais s'ajoutent.</p>
 <p>Chaises non fournies, à prévoir par l'organisateur.</p>
 <p class="tva">TVA non applicable, article 293 B du CGI</p>
 </div>
@@ -368,7 +369,7 @@ galerie = '''
 <section>
 <div class="wrap">
 <div class="centre">
-<div class="suits" aria-hidden="true">♠ ♦ ♣ ♥</div>
+<div class="suits" aria-hidden="true">♦ ♠ ♥ ♣</div>
 <h1 class="titre">Galerie</h1>
 <p class="lead">Les tables, les jetons et l'ambiance YesMoreBet.</p>
 </div>
@@ -391,15 +392,15 @@ page(
 # ---------------------------------------------------------------- FAQ
 faq_items = [
     ("C'est légal ?", "Oui. Les jetons sont 100 % fictifs et n'ont aucune valeur. Il n'y a jamais d'argent réel en jeu. C'est une animation de loisir, au même titre qu'un karaoké ou un photobooth."),
-    ("Avec quoi jouent les invités ?", "Chaque invité reçoit des jetons fictifs YesMoreBet en début de soirée. Tout le monde part à égalité, et la soirée se termine par un classement des meilleurs joueurs."),
+    ("Avec quoi jouent les invités ?", "Chaque invité reçoit un jeton fictif de 100 en début de soirée. À la table, le croupier lui fait la monnaie, par exemple 20 jetons de 5 ou 10 jetons de 10. Tout le monde part à égalité, et la soirée se termine par un classement des meilleurs joueurs."),
     ("Faut-il savoir jouer ?", "Pas du tout. J'explique les règles à chaque nouveau joueur, simplement et avec le sourire. En quelques minutes, tout le monde suit."),
     ("Combien de temps dure l'animation ?", "Ça dépend de plusieurs choses : l'ambiance, le nombre d'invités, le déroulé de votre soirée. Une animation peut durer 1 h 30, 2 heures, souvent plus. Le forfait va jusqu'à 4 heures. Si vous souhaitez que ça dure plus longtemps, on en parle ensemble et je l'intègre à votre devis."),
     ("Combien de temps pour l'installation ?", "Comptez environ 30 minutes avant l'arrivée des invités pour installer, et autant après pour tout ranger. Prévoyez-le dans votre planning."),
     ("De combien de place avez-vous besoin ?", "Environ 2,5 m sur 2,5 m pour une table de blackjack, et 3 m de diamètre pour la roulette. Le sol doit être plat."),
     ("Les chaises sont-elles fournies ?", "Non, elles sont à prévoir par l'organisateur. Comptez 6 chaises pour le blackjack. À la roulette, on joue debout."),
-    ("Combien de tables pour mes invités ?", "Jusqu'à 15 invités, une table suffit. De 15 à 35 invités, je conseille deux tables. De 35 à 60, trois tables. Au-delà de 60 invités, on en parle et je vous fais une proposition sur mesure."),
+    ("Combien de tables pour mes invités ?", "Jusqu'à 15 invités, une table suffit. De 15 à 40 invités, je conseille deux tables. Au-delà de 40 invités, on en parle et je vous fais une proposition sur mesure."),
     ("Vous vous déplacez où ?", "Partout sur la Côte d'Azur : Cannes, Antibes, Nice, Grasse, Mandelieu, Monaco et alentours. Pour un événement plus loin, appelez-moi, on trouvera une solution."),
-    ("Les prix incluent-ils le déplacement ?", "Les prix sont indiqués à partir de. Le déplacement dépend du lieu de votre événement, il est précisé dans votre devis, sans surprise."),
+    ("Les prix incluent-ils le déplacement ?", "Oui, de Nice jusqu'à Mandelieu-la-Napoule. Au-delà, des frais s'ajoutent, et ils sont indiqués dans votre devis avant que vous confirmiez."),
     ("Comment réserver ma date ?", "Un acompte de 30 % confirme votre date. Il vous protège, vous et votre date, et il me protège aussi en cas d'annulation de dernière minute. Le solde est réglé en fin de prestation."),
     ("Et si je dois annuler ?", "Plus de 15 jours avant : l'acompte est remboursé en totalité. Entre 15 et 7 jours avant : 50 % de l'acompte est remboursé. Moins de 7 jours avant : l'acompte est conservé. Si c'est moi qui annule, je vous rembourse 100 % sous 5 jours ouvrés."),
 ]
@@ -407,7 +408,7 @@ faq = '''
 <section>
 <div class="wrap">
 <div class="centre">
-<div class="suits" aria-hidden="true">♠ ♦ ♣ ♥</div>
+<div class="suits" aria-hidden="true">♦ ♠ ♥ ♣</div>
 <h1 class="titre">Questions fréquentes</h1>
 <p class="lead">Une autre question ? Appelez-moi ou écrivez-moi sur WhatsApp.</p>
 </div>
@@ -440,7 +441,7 @@ contact = f'''
 <section>
 <div class="wrap">
 <div class="centre">
-<div class="suits" aria-hidden="true">♠ ♦ ♣ ♥</div>
+<div class="suits" aria-hidden="true">♦ ♠ ♥ ♣</div>
 <h1 class="titre">Contact</h1>
 <p class="lead">Pour recevoir votre devis gratuit, indiquez-moi la date, le lieu, le nombre d'invités et le type de soirée. Je vous réponds sous 24 à 48 h.</p>
 </div>
