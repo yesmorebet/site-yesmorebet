@@ -306,7 +306,7 @@ tarifs = f'''
 
 <div class="notes">
 <p><b>Plus de 40 invités :</b> sur devis, contactez-moi.</p>
-<p><b>Déplacement :</b> sans frais de Nice jusqu'à Mandelieu-la-Napoule. Au-delà, des frais s'ajoutent.</p>
+<p><b>Déplacement :</b> sans frais de Nice jusqu'à Mandelieu-la-Napoule, Grasse comprise. Plus loin, des frais peuvent s'ajouter.</p>
 <p>Chaises non fournies, à prévoir par l'organisateur.</p>
 <p class="tva">TVA non applicable, article 293 B du CGI</p>
 </div>
@@ -400,7 +400,7 @@ faq_items = [
     ("Les chaises sont-elles fournies ?", "Non, elles sont à prévoir par l'organisateur. Comptez 6 chaises pour le blackjack. À la roulette, on joue debout."),
     ("Combien de tables pour mes invités ?", "Jusqu'à 15 invités, une table suffit. De 15 à 40 invités, je conseille deux tables. Au-delà de 40 invités, on en parle et je vous fais une proposition sur mesure."),
     ("Vous vous déplacez où ?", "Partout sur la Côte d'Azur : Cannes, Antibes, Nice, Grasse, Mandelieu, Monaco et alentours. Pour un événement plus loin, appelez-moi, on trouvera une solution."),
-    ("Les prix incluent-ils le déplacement ?", "Oui, de Nice jusqu'à Mandelieu-la-Napoule. Au-delà, des frais s'ajoutent, et ils sont indiqués dans votre devis avant que vous confirmiez."),
+    ("Les prix incluent-ils le déplacement ?", "Oui, de Nice jusqu'à Mandelieu-la-Napoule, Grasse comprise. Plus loin, des frais peuvent s'ajouter, et ils sont indiqués dans votre devis avant que vous confirmiez."),
     ("Comment réserver ma date ?", "Un acompte de 30 % confirme votre date. Il vous protège, vous et votre date, et il me protège aussi en cas d'annulation de dernière minute. Le solde est réglé en fin de prestation."),
     ("Et si je dois annuler ?", "Plus de 15 jours avant : l'acompte est remboursé en totalité. Entre 15 et 7 jours avant : 50 % de l'acompte est remboursé. Moins de 7 jours avant : l'acompte est conservé. Si c'est moi qui annule, je vous rembourse 100 % sous 5 jours ouvrés."),
 ]
