@@ -32,6 +32,13 @@ NAV = [
     ("contact.html", "Contact"),
 ]
 
+# Pages par type de soirée et par ville (liens en bas de page et sur l'accueil)
+SOIREES = [
+    ("animation-casino-cannes.html", "Animation casino à Cannes"),
+    ("animation-casino-mariage.html", "Animation casino pour un mariage"),
+    ("animation-casino-entreprise.html", "Animation casino en entreprise"),
+]
+
 
 def btn_appeler(cls="btn btn-or"):
     return f'<a class="{cls}" href="tel:{TEL}">{ICO_TEL}Appeler</a>'
@@ -59,6 +66,8 @@ def page(fichier, titre, description, corps, image="assets/img/og-yesmorebet.jpg
     nav = "\n".join(
         f'<a href="{f}"{" aria-current=page" if f == fichier else ""}>{t}</a>' for f, t in NAV
     )
+    for signe in ":?!":
+        corps = corps.replace(f" {signe}", f"\u00a0{signe}")
     robots = '<meta name="robots" content="noindex, nofollow">' if APERCU else '<meta name="robots" content="index, follow">'
     url = SITE + "/" + ("" if fichier == "index.html" else fichier)
     html = f'''<!doctype html>
@@ -109,6 +118,10 @@ def page(fichier, titre, description, corps, image="assets/img/og-yesmorebet.jpg
 <ul>{"".join(f'<li><a href="{f}">{t}</a></li>' for f, t in NAV)}</ul>
 </div>
 <div>
+<h3>Vos soirées</h3>
+<ul>{"".join(f'<li><a href="{f}">{t}</a></li>' for f, t in SOIREES)}</ul>
+</div>
+<div>
 <h3>Contact</h3>
 <ul>
 <li><a href="tel:{TEL}">{TEL_AFF}</a></li>
@@ -145,7 +158,7 @@ jsonld = {
     "telephone": TEL,
     "email": MAIL,
     "image": SITE + "/assets/img/og-yesmorebet.jpg",
-    "areaServed": ["Alpes-Maritimes", "Var", "Côte d'Azur"],
+    "areaServed": ["Cannes", "Antibes", "Nice", "Grasse", "Mandelieu-la-Napoule", "Monaco", "Alpes-Maritimes", "Var"],
     "address": {"@type": "PostalAddress", "addressLocality": "Vallauris", "postalCode": "06220", "addressCountry": "FR"},
     "priceRange": "À partir de 450 €",
     "sameAs": [INSTA],
@@ -233,7 +246,7 @@ accueil = f'''
 <div class="etape"><b>4</b><h3>Faites vos jeux</h3><p>J'anime la soirée, puis je range tout. Vous n'avez rien à gérer.</p></div>
 </div>
 <div class="tags">
-<span>Mariages</span><span>Anniversaires</span><span>Soirées d'entreprise</span><span>Soirées privées</span><span>EVG et EVJF</span><span>Soirées sur yacht</span>
+<a href="animation-casino-mariage.html">Mariages</a><span>Anniversaires</span><a href="animation-casino-entreprise.html">Soirées d'entreprise</a><span>Soirées privées</span><span>EVG et EVJF</span><span>Soirées sur yacht</span>
 </div>
 </div>
 </section>
@@ -241,7 +254,7 @@ accueil = f'''
 
 page(
     "index.html",
-    "YesMoreBet Event | Animation casino fictif sur la Côte d'Azur",
+    "Animation casino fictif à Cannes et sur la Côte d'Azur | YesMoreBet Event",
     "Animation casino fictif avec croupier professionnel pour vos soirées privées, mariages et événements d'entreprise à Cannes, Antibes, Nice et sur toute la Côte d'Azur.",
     accueil,
     extra_head='<script type="application/ld+json">' + json.dumps(jsonld, ensure_ascii=False) + "</script>",
@@ -462,6 +475,198 @@ page(
     "Contact | YesMoreBet Event",
     "Contactez YesMoreBet par téléphone, WhatsApp ou email pour un devis gratuit d'animation casino fictif sur la Côte d'Azur.",
     contact,
+)
+
+# ---------------------------------------------------------------- PAGES PAR SOIREE ET PAR VILLE
+def faq_bloc(items, titre="Vos questions"):
+    return f'''<section class="alt"><div class="wrap">
+<div class="centre"><h2 class="titre">{titre}</h2></div>
+<div class="faq">''' + "\n".join(f"<details><summary>{q}</summary><p>{r}</p></details>" for q, r in items) + '''</div>
+<p class="centre" style="margin-top:24px"><a href="faq.html">Voir toutes les questions fréquentes</a></p>
+</div></section>
+'''
+
+
+def service_ld(nom, description, fichier, zones):
+    ld = {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": nom,
+        "description": description,
+        "url": f"{SITE}/{fichier}",
+        "areaServed": zones,
+        "provider": {"@type": "EntertainmentBusiness", "name": "YesMoreBet Event", "url": SITE, "telephone": TEL},
+    }
+    return '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>"
+
+
+ZONES = ["Cannes", "Antibes", "Nice", "Grasse", "Mandelieu-la-Napoule", "Monaco"]
+
+# --- Cannes
+cannes = f'''
+<section>
+<div class="wrap split">
+<div class="texte">
+<div class="kicker">Cannes et alentours</div>
+<h1 class="titre">Animation casino fictif à Cannes</h1>
+<p class="lead">J'installe de vraies tables de blackjack et de roulette chez vous, dans votre villa, votre hôtel ou votre salle, et je les anime. Tout est 100 % fictif, sans argent réel.</p>
+<p style="margin-top:16px">Je suis basé à Vallauris, à côté de Cannes. Le déplacement est compris, et vous avez la même personne au téléphone et derrière la table.</p>
+<div class="btns" style="margin-top:28px">{btn_appeler()}{btn_whatsapp()}</div>
+</div>
+<img src="assets/img/guillaume-croupier-roulette.webp" alt="Guillaume, croupier YesMoreBet, à la table de roulette" fetchpriority="high">
+</div>
+</section>
+
+<section class="alt">
+<div class="wrap">
+<div class="centre">
+<div class="kicker">Où j'interviens à Cannes</div>
+<h2 class="titre">Un casino d'un soir, là où vous recevez</h2>
+</div>
+<div class="etapes" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">
+<div class="etape"><h3>En villa ou en appartement</h3><p>Pour un anniversaire ou une soirée entre amis, au salon ou sur une terrasse couverte. Une table de blackjack demande environ 2,5 m sur 2,5 m.</p></div>
+<div class="etape"><h3>À l'hôtel ou en salle</h3><p>Pour une réception, un cocktail ou un dîner. Les tables sont prêtes avant l'arrivée de vos invités, comptez 30 minutes d'installation.</p></div>
+<div class="etape"><h3>Sur un yacht à quai</h3><p>C'est possible si la place et l'accès le permettent. On regarde ensemble la passerelle et le salon avant de réserver.</p></div>
+<div class="etape"><h3>Pendant les congrès</h3><p>Cannes accueille des salons professionnels toute l'année. Une table de casino fictif aide vos clients et vos équipes à faire connaissance en fin de journée.</p></div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap split">
+<img src="assets/img/roulette-main-logo.webp" alt="Cylindre de roulette et jetons sur le tapis YesMoreBet" loading="lazy">
+<div class="texte">
+<div class="kicker">Avant de réserver</div>
+<h2 class="titre">Ce que je vérifie avec vous</h2>
+<p class="lead">Les tables font environ 2 mètres de long. Pour que tout se passe bien le jour J, j'ai besoin de connaître les lieux.</p>
+<p style="margin-top:16px">Dites-moi s'il y a des escaliers ou un ascenseur, où je peux me garer pour décharger et si le sol est plat. En centre-ville et sur la Croisette, le stationnement se prépare à l'avance.</p>
+<p style="margin-top:16px">Une table suffit jusqu'à 15 invités, à partir de 790 €. De 15 à 40 invités, je conseille deux tables, à partir de 1 490 €. <a href="tarifs.html">Voir le détail des tarifs</a>.</p>
+</div>
+</div>
+</section>
+''' + faq_bloc([
+    ("Le déplacement à Cannes est-il compris ?", "Oui. Il est compris de Nice jusqu'à Mandelieu-la-Napoule, Grasse comprise. Cannes, Le Cannet, Mougins et Antibes sont donc dans la zone."),
+    ("Peut-on jouer dehors ?", "Oui, si le temps est sec, que le sol est plat et que les tables sont à l'abri du vent et de l'humidité. Prévoyez une solution à l'intérieur au cas où."),
+    ("Combien de temps à l'avance faut-il réserver ?", "Je conseille 3 à 4 semaines, et un peu plus au printemps et en été."),
+    ("Parlez-vous anglais ?", "Ma langue principale est le français. Mon anglais est correct, mais je ne suis pas bilingue."),
+], "Vos questions sur une soirée à Cannes") + contact_bloc("Une date à Cannes ?")
+page(
+    "animation-casino-cannes.html",
+    "Animation casino à Cannes, 100 % fictif | YesMoreBet Event",
+    "Animation casino fictif à Cannes : tables de blackjack et de roulette avec croupier professionnel, en villa, à l'hôtel ou en entreprise. Déplacement compris.",
+    cannes,
+    extra_head=service_ld("Animation casino fictif à Cannes", "Tables de blackjack et de roulette avec croupier professionnel, sans argent réel, à Cannes et alentours.", "animation-casino-cannes.html", ["Cannes", "Le Cannet", "Mougins", "Mandelieu-la-Napoule", "Vallauris", "Antibes"]),
+)
+
+# --- Mariage
+mariage = f'''
+<section>
+<div class="wrap split">
+<div class="texte">
+<div class="kicker">Mariages sur la Côte d'Azur</div>
+<h1 class="titre">Une animation casino pour votre mariage</h1>
+<p class="lead">Des tables de blackjack et de roulette pour que vos invités s'amusent et fassent connaissance, même ceux qui ne dansent pas. Sans argent réel.</p>
+<p style="margin-top:16px">Dans un mariage, les deux familles et les groupes d'amis ne se connaissent pas toujours. Autour d'une table, on se parle vite : on compte ensemble, on s'encourage et on rigole.</p>
+<div class="btns" style="margin-top:28px">{btn_appeler()}{btn_whatsapp()}</div>
+</div>
+<img src="assets/img/roulette-jetons-logo.webp" alt="Table de roulette YesMoreBet avec cylindre en bois et jetons colorés" fetchpriority="high">
+</div>
+</section>
+
+<section class="alt">
+<div class="wrap">
+<div class="centre">
+<div class="kicker">À quel moment ?</div>
+<h2 class="titre">Trois moments où ça marche bien</h2>
+</div>
+<div class="etapes" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">
+<div class="etape"><h3>Pendant le vin d'honneur</h3><p>Vous partez faire les photos, vos invités patientent. Les tables les occupent, et chacun passe quand il veut.</p></div>
+<div class="etape"><h3>Après le repas</h3><p>À l'ouverture du bal, une partie des invités danse, l'autre joue. Personne ne reste assis à regarder sa montre.</p></div>
+<div class="etape"><h3>La veille ou le lendemain</h3><p>Pour un dîner d'accueil ou un brunch en plus petit comité, une seule table suffit souvent.</p></div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap split">
+<img src="assets/img/blackjack-table-jeu.webp" alt="Partie de blackjack sur un tapis aux couleurs YesMoreBet" loading="lazy">
+<div class="texte">
+<div class="kicker">Côté organisation</div>
+<h2 class="titre">Rien à gérer pour vous</h2>
+<p class="lead">J'arrive avec tout le matériel, j'installe, j'anime et je range.</p>
+<p style="margin-top:16px">Je me cale sur votre planning, avec votre wedding planner ou votre lieu de réception si vous en avez. Il me faut un sol plat, environ 2,5 m sur 2,5 m pour le blackjack et 3 m de diamètre pour la roulette. Prévoyez 6 chaises pour le blackjack, la roulette se joue debout.</p>
+<p style="margin-top:16px">De 15 à 40 joueurs, je conseille deux tables, à partir de 1 490 €. Pour un mariage plus grand, tout le monde ne joue pas en même temps, je vous fais donc une proposition sur mesure. <a href="tarifs.html">Voir les tarifs</a>.</p>
+</div>
+</div>
+</section>
+''' + faq_bloc([
+    ("Est-ce que ça convient à tous les invités ?", "Oui, il n'y a jamais d'argent en jeu et j'explique les règles à la table. Les grands-parents jouent aussi bien que les amis. Pour les enfants, c'est à vous et à leurs parents de décider."),
+    ("Est-ce que ça gêne le DJ ou le repas ?", "Non. On choisit ensemble un coin un peu à l'écart de la piste, où l'on s'entend parler."),
+    ("Combien de temps dure l'animation ?", "Souvent entre 1 h 30 et 4 heures, selon le moment choisi. Le forfait va jusqu'à 4 heures."),
+    ("Combien de temps à l'avance faut-il réserver ?", "Dès que vous avez votre date et votre lieu. Les week-ends du printemps et de l'été partent en premier."),
+], "Vos questions sur un mariage") + contact_bloc("Parlons de votre mariage")
+page(
+    "animation-casino-mariage.html",
+    "Animation casino pour mariage, Côte d'Azur | YesMoreBet Event",
+    "Occupez vos invités pendant le vin d'honneur ou la soirée : tables de blackjack et de roulette avec croupier professionnel, 100 % fictif, sur la Côte d'Azur.",
+    mariage,
+    extra_head=service_ld("Animation casino fictif pour mariage", "Tables de blackjack et de roulette avec croupier professionnel pour un mariage, sans argent réel.", "animation-casino-mariage.html", ZONES),
+)
+
+# --- Entreprise
+entreprise = f'''
+<section>
+<div class="wrap split">
+<div class="texte">
+<div class="kicker">Entreprises et comités d'entreprise</div>
+<h1 class="titre">Animation casino pour vos soirées d'entreprise</h1>
+<p class="lead">Team building, soirée de fin d'année, repas d'équipe ou réception client : des tables de blackjack et de roulette avec un croupier de métier, sans argent réel.</p>
+<p style="margin-top:16px">À la table, il n'y a plus de services ni de hiérarchie. Tout le monde a les mêmes jetons fictifs au départ, et les débutants s'en sortent aussi bien que les habitués.</p>
+<div class="btns" style="margin-top:28px">{btn_appeler()}{btn_mail()}</div>
+</div>
+<img src="assets/img/blackjack-croupier-cartes.webp" alt="Croupier YesMoreBet à une table de blackjack" fetchpriority="high">
+</div>
+</section>
+
+<section class="alt">
+<div class="wrap">
+<div class="centre">
+<div class="kicker">Le déroulé</div>
+<h2 class="titre">Une animation qui tient dans votre programme</h2>
+</div>
+<div class="etapes">
+<div class="etape"><b>1</b><h3>J'installe</h3><p>Environ 30 minutes avant, dans vos locaux, au restaurant ou dans votre salle de séminaire.</p></div>
+<div class="etape"><b>2</b><h3>Vos équipes arrivent</h3><p>Un mot de bienvenue, un jeton fictif pour chacun, et les premières parties démarrent.</p></div>
+<div class="etape"><b>3</b><h3>Tout le monde joue</h3><p>J'explique les règles au fur et à mesure. On vient, on part, on revient quand on veut.</p></div>
+<div class="etape"><b>4</b><h3>Le classement</h3><p>J'annonce les meilleurs joueurs, puis je range tout et je repars avec le matériel.</p></div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap split">
+<img src="assets/img/jetons-yesmorebet-gros-plan.webp" alt="Jetons personnalisés YesMoreBet dans leur rack" loading="lazy">
+<div class="texte">
+<div class="kicker">Côté pratique</div>
+<h2 class="titre">Ce qu'il vous faut pour valider</h2>
+<p class="lead">Je vous envoie un devis gratuit sous 24 à 48 h, clair et détaillé, à transmettre à votre direction ou à votre comité d'entreprise.</p>
+<p style="margin-top:16px">Il n'y a jamais d'argent réel : les jetons sont fictifs et n'ont aucune valeur. J'en profite aussi pour rappeler aux joueurs les dangers bien réels des jeux d'argent.</p>
+<p style="margin-top:16px">De 15 à 40 participants, je conseille deux tables, à partir de 1 490 €. Au-delà, je vous fais une proposition sur mesure. Je me déplace à Sophia Antipolis, Cannes, Nice, Antibes, Grasse et Monaco. <a href="tarifs.html">Voir les tarifs</a>.</p>
+</div>
+</div>
+</section>
+''' + faq_bloc([
+    ("Peut-on l'organiser dans nos locaux ?", "Oui, s'il y a un sol plat et assez de place : environ 2,5 m sur 2,5 m pour le blackjack et 3 m de diamètre pour la roulette. Prévoyez 6 chaises."),
+    ("Est-ce adapté à ceux qui n'aiment pas les jeux ?", "Oui. Personne n'est obligé de jouer, et beaucoup regardent d'abord avant de se lancer."),
+    ("Que mettez-vous sur le devis ?", "La prestation, la durée, le déplacement et les conditions de réservation. La TVA n'est pas applicable, article 293 B du CGI."),
+    ("Comment réserver la date ?", "Un acompte de 30 % confirme la date, et le solde est réglé en fin de prestation."),
+], "Vos questions sur une soirée d'entreprise") + contact_bloc("Parlons de votre événement")
+page(
+    "animation-casino-entreprise.html",
+    "Animation casino entreprise et team building | YesMoreBet Event",
+    "Team building, soirée d'entreprise ou CSE sur la Côte d'Azur : tables de blackjack et de roulette avec croupier professionnel, 100 % fictif. Devis gratuit.",
+    entreprise,
+    extra_head=service_ld("Animation casino fictif en entreprise", "Tables de blackjack et de roulette avec croupier professionnel pour team building et soirées d'entreprise, sans argent réel.", "animation-casino-entreprise.html", ZONES + ["Sophia Antipolis"]),
 )
 
 # ---------------------------------------------------------------- MENTIONS LEGALES

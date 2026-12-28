@@ -85,7 +85,7 @@ section{padding:80px 0}
 .etape p{color:var(--creme);font-size:15px}
 
 .tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px;justify-content:center}
-.tags span{border:1px solid var(--gris);border-radius:999px;padding:10px 18px;font-size:15px;color:var(--creme)}
+.tags a,.tags span{border:1px solid var(--gris);border-radius:999px;padding:10px 18px;font-size:15px;color:var(--creme)}
 
 /* Pricing */
 .bandeau{border:2px solid var(--or);border-radius:8px;background:#1A1610;padding:24px 28px;text-align:center;display:flex;flex-direction:column;gap:8px}
@@ -188,3 +188,4 @@ section{padding:80px 0}
   .barre-mobile{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(14,14,14,.97);border-top:1px solid var(--gris)}
   .barre-mobile .btn{flex:1;padding:12px 10px}
 }
+.tags a{text-decoration:none}.tags a:hover{border-color:var(--or);color:var(--or)}
