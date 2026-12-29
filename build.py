@@ -508,7 +508,7 @@ zone = f'''
 <div class="wrap split">
 <div class="texte">
 <div class="kicker">Côte d'Azur, Alpes-Maritimes, 06</div>
-<h1 class="titre">Animation casino partout dans les Alpes-Maritimes</h1>
+<h1 class="titre">Animation casino dans toutes les <span style="white-space:nowrap">Alpes-Maritimes</span></h1>
 <p class="lead">De Mandelieu à Menton, j'installe de vraies tables de blackjack et de roulette là où vous recevez, et je les anime. Tout est 100 % fictif, sans argent réel.</p>
 <p style="margin-top:16px">Mariage, anniversaire, EVG, EVJF, team building, comité d'entreprise ou soirée privée : dites-moi où et quand, je viens avec tout le matériel. Je suis basé à Vallauris, entre Cannes et Antibes.</p>
 <div class="btns" style="margin-top:28px">{btn_appeler()}{btn_whatsapp()}</div>
@@ -521,9 +521,9 @@ zone = f'''
 <div class="wrap">
 <div class="centre">
 <div class="kicker">Où je me déplace</div>
-<h2 class="titre">Toute la Côte d'Azur, du bord de mer à l'arrière-pays</h2>
+<h2 class="titre">Je viens sur toute la Côte d'Azur</h2>
 </div>
-<div class="etapes" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">
+<div class="etapes" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr))">
 <div class="etape"><h3>Cannes, Le Cannet, Mandelieu</h3><p>Villas, appartements, hôtels et soirées pendant les congrès. Déplacement compris.</p></div>
 <div class="etape"><h3>Antibes, Juan-les-Pins, Vallauris</h3><p>Soirées privées, anniversaires, et yachts à quai si la place et l'accès le permettent. Déplacement compris.</p></div>
 <div class="etape"><h3>Sophia Antipolis, Valbonne, Biot</h3><p>Team building, repas d'équipe et comités d'entreprise, dans vos locaux ou au restaurant. Déplacement compris.</p></div>
