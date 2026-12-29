@@ -34,7 +34,7 @@ NAV = [
 
 # Pages par type de soirée et par ville (liens en bas de page et sur l'accueil)
 SOIREES = [
-    ("animation-casino-cannes.html", "Animation casino à Cannes"),
+    ("animation-casino-alpes-maritimes.html", "Animation casino dans le 06"),
     ("animation-casino-mariage.html", "Animation casino pour un mariage"),
     ("animation-casino-entreprise.html", "Animation casino en entreprise"),
 ]
@@ -246,7 +246,7 @@ accueil = f'''
 <div class="etape"><b>4</b><h3>Faites vos jeux</h3><p>J'anime la soirée, puis je range tout. Vous n'avez rien à gérer.</p></div>
 </div>
 <div class="tags">
-<a href="animation-casino-mariage.html">Mariages</a><span>Anniversaires</span><a href="animation-casino-entreprise.html">Soirées d'entreprise</a><span>Soirées privées</span><span>EVG et EVJF</span><span>Soirées sur yacht</span>
+<a href="animation-casino-mariage.html">Mariages</a><span>Anniversaires</span><a href="animation-casino-entreprise.html">Soirées d'entreprise</a><span>Soirées privées</span><span>EVG et EVJF</span><span>Soirées sur yacht</span><a href="animation-casino-alpes-maritimes.html">Partout dans le 06</a>
 </div>
 </div>
 </section>
@@ -254,7 +254,7 @@ accueil = f'''
 
 page(
     "index.html",
-    "Animation casino fictif à Cannes et sur la Côte d'Azur | YesMoreBet Event",
+    "Animation casino fictif sur la Côte d'Azur (06) | YesMoreBet Event",
     "Animation casino fictif avec croupier professionnel pour vos soirées privées, mariages et événements d'entreprise à Cannes, Antibes, Nice et sur toute la Côte d'Azur.",
     accueil,
     extra_head='<script type="application/ld+json">' + json.dumps(jsonld, ensure_ascii=False) + "</script>",
@@ -502,15 +502,15 @@ def service_ld(nom, description, fichier, zones):
 
 ZONES = ["Cannes", "Antibes", "Nice", "Grasse", "Mandelieu-la-Napoule", "Monaco"]
 
-# --- Cannes
-cannes = f'''
+# --- Alpes-Maritimes
+zone = f'''
 <section>
 <div class="wrap split">
 <div class="texte">
-<div class="kicker">Cannes et alentours</div>
-<h1 class="titre">Animation casino fictif à Cannes</h1>
-<p class="lead">J'installe de vraies tables de blackjack et de roulette chez vous, dans votre villa, votre hôtel ou votre salle, et je les anime. Tout est 100 % fictif, sans argent réel.</p>
-<p style="margin-top:16px">Je suis basé à Vallauris, à côté de Cannes. Le déplacement est compris, et vous avez la même personne au téléphone et derrière la table.</p>
+<div class="kicker">Côte d'Azur, Alpes-Maritimes, 06</div>
+<h1 class="titre">Animation casino partout dans les Alpes-Maritimes</h1>
+<p class="lead">De Mandelieu à Menton, j'installe de vraies tables de blackjack et de roulette là où vous recevez, et je les anime. Tout est 100 % fictif, sans argent réel.</p>
+<p style="margin-top:16px">Mariage, anniversaire, EVG, EVJF, team building, comité d'entreprise ou soirée privée : dites-moi où et quand, je viens avec tout le matériel. Je suis basé à Vallauris, entre Cannes et Antibes.</p>
 <div class="btns" style="margin-top:28px">{btn_appeler()}{btn_whatsapp()}</div>
 </div>
 <img src="assets/img/guillaume-croupier-roulette.webp" alt="Guillaume, croupier YesMoreBet, à la table de roulette" fetchpriority="high">
@@ -520,14 +520,16 @@ cannes = f'''
 <section class="alt">
 <div class="wrap">
 <div class="centre">
-<div class="kicker">Où j'interviens à Cannes</div>
-<h2 class="titre">Un casino d'un soir, là où vous recevez</h2>
+<div class="kicker">Où je me déplace</div>
+<h2 class="titre">Toute la Côte d'Azur, du bord de mer à l'arrière-pays</h2>
 </div>
-<div class="etapes" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">
-<div class="etape"><h3>En villa ou en appartement</h3><p>Pour un anniversaire ou une soirée entre amis, au salon ou sur une terrasse couverte. Une table de blackjack demande environ 2,5 m sur 2,5 m.</p></div>
-<div class="etape"><h3>À l'hôtel ou en salle</h3><p>Pour une réception, un cocktail ou un dîner. Les tables sont prêtes avant l'arrivée de vos invités, comptez 30 minutes d'installation.</p></div>
-<div class="etape"><h3>Sur un yacht à quai</h3><p>C'est possible si la place et l'accès le permettent. On regarde ensemble la passerelle et le salon avant de réserver.</p></div>
-<div class="etape"><h3>Pendant les congrès</h3><p>Cannes accueille des salons professionnels toute l'année. Une table de casino fictif aide vos clients et vos équipes à faire connaissance en fin de journée.</p></div>
+<div class="etapes" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">
+<div class="etape"><h3>Cannes, Le Cannet, Mandelieu</h3><p>Villas, appartements, hôtels et soirées pendant les congrès. Déplacement compris.</p></div>
+<div class="etape"><h3>Antibes, Juan-les-Pins, Vallauris</h3><p>Soirées privées, anniversaires, et yachts à quai si la place et l'accès le permettent. Déplacement compris.</p></div>
+<div class="etape"><h3>Sophia Antipolis, Valbonne, Biot</h3><p>Team building, repas d'équipe et comités d'entreprise, dans vos locaux ou au restaurant. Déplacement compris.</p></div>
+<div class="etape"><h3>Nice, Cagnes, Villeneuve-Loubet</h3><p>Mariages, soirées d'entreprise et réceptions en salle ou à l'hôtel. Déplacement compris.</p></div>
+<div class="etape"><h3>Grasse, Mougins, Mouans-Sartoux</h3><p>Mas, domaines et maisons avec jardin, pour un mariage ou une fête de famille. Déplacement compris jusqu'à Grasse.</p></div>
+<div class="etape"><h3>Monaco, Menton et le Var</h3><p>Je viens aussi. Des frais de déplacement peuvent s'ajouter, et ils sont indiqués dans votre devis avant que vous confirmiez.</p></div>
 </div>
 </div>
 </section>
@@ -539,23 +541,23 @@ cannes = f'''
 <div class="kicker">Avant de réserver</div>
 <h2 class="titre">Ce que je vérifie avec vous</h2>
 <p class="lead">Les tables font environ 2 mètres de long. Pour que tout se passe bien le jour J, j'ai besoin de connaître les lieux.</p>
-<p style="margin-top:16px">Dites-moi s'il y a des escaliers ou un ascenseur, où je peux me garer pour décharger et si le sol est plat. En centre-ville et sur la Croisette, le stationnement se prépare à l'avance.</p>
+<p style="margin-top:16px">Dites-moi s'il y a des escaliers ou un ascenseur, où je peux me garer pour décharger et si le sol est plat. Comptez environ 2,5 m sur 2,5 m pour le blackjack et 3 m de diamètre pour la roulette.</p>
 <p style="margin-top:16px">Une table suffit jusqu'à 15 invités, à partir de 790 €. De 15 à 40 invités, je conseille deux tables, à partir de 1 490 €. <a href="tarifs.html">Voir le détail des tarifs</a>.</p>
 </div>
 </div>
 </section>
 ''' + faq_bloc([
-    ("Le déplacement à Cannes est-il compris ?", "Oui. Il est compris de Nice jusqu'à Mandelieu-la-Napoule, Grasse comprise. Cannes, Le Cannet, Mougins et Antibes sont donc dans la zone."),
+    ("Le déplacement est-il compris ?", "Oui, de Nice jusqu'à Mandelieu-la-Napoule, Grasse comprise. Plus loin, des frais peuvent s'ajouter, et ils sont indiqués dans votre devis."),
+    ("Ma ville n'est pas dans la liste, vous venez quand même ?", "Oui, la liste n'est pas complète. Appelez-moi ou écrivez-moi avec l'adresse, et je vous réponds."),
     ("Peut-on jouer dehors ?", "Oui, si le temps est sec, que le sol est plat et que les tables sont à l'abri du vent et de l'humidité. Prévoyez une solution à l'intérieur au cas où."),
     ("Combien de temps à l'avance faut-il réserver ?", "Je conseille 3 à 4 semaines, et un peu plus au printemps et en été."),
-    ("Parlez-vous anglais ?", "Ma langue principale est le français. Mon anglais est correct, mais je ne suis pas bilingue."),
-], "Vos questions sur une soirée à Cannes") + contact_bloc("Une date à Cannes ?")
+], "Vos questions sur le déplacement") + contact_bloc("Une date dans le 06 ?")
 page(
-    "animation-casino-cannes.html",
-    "Animation casino à Cannes, 100 % fictif | YesMoreBet Event",
-    "Animation casino fictif à Cannes : tables de blackjack et de roulette avec croupier professionnel, en villa, à l'hôtel ou en entreprise. Déplacement compris.",
-    cannes,
-    extra_head=service_ld("Animation casino fictif à Cannes", "Tables de blackjack et de roulette avec croupier professionnel, sans argent réel, à Cannes et alentours.", "animation-casino-cannes.html", ["Cannes", "Le Cannet", "Mougins", "Mandelieu-la-Napoule", "Vallauris", "Antibes"]),
+    "animation-casino-alpes-maritimes.html",
+    "Animation casino dans les Alpes-Maritimes (06) | YesMoreBet Event",
+    "Animation casino fictif dans tout le 06 : Cannes, Nice, Antibes, Grasse, Sophia Antipolis, Monaco. Tables de blackjack et de roulette avec croupier professionnel.",
+    zone,
+    extra_head=service_ld("Animation casino fictif dans les Alpes-Maritimes", "Tables de blackjack et de roulette avec croupier professionnel, sans argent réel, sur toute la Côte d'Azur.", "animation-casino-alpes-maritimes.html", ZONES + ["Sophia Antipolis", "Alpes-Maritimes", "Var"]),
 )
 
 # --- Mariage
@@ -663,7 +665,7 @@ entreprise = f'''
 ], "Vos questions sur une soirée d'entreprise") + contact_bloc("Parlons de votre événement")
 page(
     "animation-casino-entreprise.html",
-    "Animation casino entreprise et team building | YesMoreBet Event",
+    "Team building casino et soirée d'entreprise, Côte d'Azur | YesMoreBet",
     "Team building, soirée d'entreprise ou CSE sur la Côte d'Azur : tables de blackjack et de roulette avec croupier professionnel, 100 % fictif. Devis gratuit.",
     entreprise,
     extra_head=service_ld("Animation casino fictif en entreprise", "Tables de blackjack et de roulette avec croupier professionnel pour team building et soirées d'entreprise, sans argent réel.", "animation-casino-entreprise.html", ZONES + ["Sophia Antipolis"]),
