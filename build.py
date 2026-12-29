@@ -542,7 +542,8 @@ zone = f'''
 <h2 class="titre">Ce que je vérifie avec vous</h2>
 <p class="lead">Les tables font environ 2 mètres de long. Pour que tout se passe bien le jour J, j'ai besoin de connaître les lieux.</p>
 <p style="margin-top:16px">Dites-moi s'il y a des escaliers ou un ascenseur, où je peux me garer pour décharger et si le sol est plat. Comptez environ 2,5 m sur 2,5 m pour le blackjack et 3 m de diamètre pour la roulette.</p>
-<p style="margin-top:16px">Une table suffit jusqu'à 15 invités, à partir de 790 €. De 15 à 40 invités, je conseille deux tables, à partir de 1 490 €. <a href="tarifs.html">Voir le détail des tarifs</a>.</p>
+<p style="margin-top:16px">Vous avez déjà vos tables, vos cartes et vos jetons ? Appelez-moi, je peux venir comme croupier seul, et ça vous coûte moins cher.</p>
+<div class="btns" style="margin-top:28px"><a class="btn btn-or" href="tarifs.html">Voir les tarifs</a></div>
 </div>
 </div>
 </section>
@@ -597,15 +598,16 @@ mariage = f'''
 <h2 class="titre">Rien à gérer pour vous</h2>
 <p class="lead">J'arrive avec tout le matériel, j'installe, j'anime et je range.</p>
 <p style="margin-top:16px">Je me cale sur votre planning, avec votre wedding planner ou votre lieu de réception si vous en avez. Il me faut un sol plat, environ 2,5 m sur 2,5 m pour le blackjack et 3 m de diamètre pour la roulette. Prévoyez 6 chaises pour le blackjack, la roulette se joue debout.</p>
-<p style="margin-top:16px">De 15 à 40 joueurs, je conseille deux tables, à partir de 1 490 €. Pour un mariage plus grand, tout le monde ne joue pas en même temps, je vous fais donc une proposition sur mesure. <a href="tarifs.html">Voir les tarifs</a>.</p>
+<p style="margin-top:16px">Si votre lieu de réception ou votre loueur fournit déjà les tables, je peux aussi venir seul pour les animer. C'est un tarif plus bas, dites-le-moi au téléphone.</p>
+<div class="btns" style="margin-top:28px"><a class="btn btn-or" href="tarifs.html">Voir les tarifs</a></div>
 </div>
 </div>
 </section>
 ''' + faq_bloc([
     ("Est-ce que ça convient à tous les invités ?", "Oui, il n'y a jamais d'argent en jeu et j'explique les règles à la table. Les grands-parents jouent aussi bien que les amis. Pour les enfants, c'est à vous et à leurs parents de décider."),
     ("Est-ce que ça gêne le DJ ou le repas ?", "Non. On choisit ensemble un coin un peu à l'écart de la piste, où l'on s'entend parler."),
-    ("Combien de temps dure l'animation ?", "Souvent entre 1 h 30 et 4 heures, selon le moment choisi. Le forfait va jusqu'à 4 heures."),
-    ("Combien de temps à l'avance faut-il réserver ?", "Dès que vous avez votre date et votre lieu. Les week-ends du printemps et de l'été partent en premier."),
+    ("Quelle durée prévoir dans notre planning ?", "Pour un vin d'honneur, comptez environ 1 h 30. En soirée, on peut aller jusqu'à 4 heures dans le forfait."),
+    ("Quand faut-il bloquer la date ?", "Dès que vous avez votre date et votre lieu. Les week-ends du printemps et de l'été partent en premier."),
 ], "Vos questions sur un mariage") + contact_bloc("Parlons de votre mariage")
 page(
     "animation-casino-mariage.html",
@@ -653,7 +655,8 @@ entreprise = f'''
 <h2 class="titre">Ce qu'il vous faut pour valider</h2>
 <p class="lead">Je vous envoie un devis gratuit sous 24 à 48 h, clair et détaillé, à transmettre à votre direction ou à votre comité d'entreprise.</p>
 <p style="margin-top:16px">Il n'y a jamais d'argent réel : les jetons sont fictifs et n'ont aucune valeur. J'en profite aussi pour rappeler aux joueurs les dangers bien réels des jeux d'argent.</p>
-<p style="margin-top:16px">De 15 à 40 participants, je conseille deux tables, à partir de 1 490 €. Au-delà, je vous fais une proposition sur mesure. Je me déplace à Sophia Antipolis, Cannes, Nice, Antibes, Grasse et Monaco. <a href="tarifs.html">Voir les tarifs</a>.</p>
+<p style="margin-top:16px">Votre entreprise ou votre comité a déjà du matériel de casino ? Je peux intervenir uniquement comme croupier, à un tarif plus bas. Je me déplace à Sophia Antipolis, Cannes, Nice, Antibes, Grasse et Monaco.</p>
+<div class="btns" style="margin-top:28px"><a class="btn btn-or" href="tarifs.html">Voir les tarifs</a></div>
 </div>
 </div>
 </section>
